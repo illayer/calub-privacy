@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "calendar": {
+    "enabled": true
+  },
+  "goals": {
+    "enabled": true,
+    "minItems": 2
+  },
+  "dailyNote": {
+    "enabled": true,
+    "minItems": 2
+  },
+  "tasks": {
+    "enabled": true,
+    "minItems": 2
+  },
+  "memo": {
+    "enabled": true,
+    "minItems": 1
+  },
+  "appOpen": {
+    "enabled": false,
+    "maxPerDay": 1,
+    "minInstallDays": 3
+  }
+}
